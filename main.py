@@ -16,4 +16,14 @@ for i in range(3):
 def greet(name):
     return "Halo, " + name + "!"
 print(greet("Dunia"))
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n-1)   
+print("Faktorial dari 5 adalah:", factorial(5))
+
 print("Program selesai.")
+
+
