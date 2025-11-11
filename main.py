@@ -10,3 +10,10 @@ if j < 5:
     print("Nilai j kurang dari 5")  
 else:
     print("Nilai j 5 atau lebih")
+
+for i in range(3):
+    print("Ini adalah iterasi ke-", i)
+def greet(name):
+    return "Halo, " + name + "!"
+print(greet("Dunia"))
+print("Program selesai.")
